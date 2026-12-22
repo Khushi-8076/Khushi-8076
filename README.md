@@ -7,11 +7,11 @@ B.Tech Information Technology graduate and aspiring Data Analyst with hands-on e
 
 - **Languages:** Python, SQL
 - **Data Analysis:** Pandas, NumPy
-- **Visualization:** Power BI, Matplotlib
+- **Visualization:** Power BI,Tableau, Matplotlib
 - **Database:** PostgreSQL, MySQL
 - **Excel:** Pivot Tables, VLOOKUP, Data Cleaning
 - **Power BI:** DAX, Power Query, Dashboard Development
-- **Other:** GitHub, Jupyter Notebook
+- **Other:** GitHub, Jupyter Notebook, Tableau Desktop 
 
 - ## 📚 Currently Learning
 
@@ -38,6 +38,12 @@ B.Tech Information Technology graduate and aspiring Data Analyst with hands-on e
 
 🔹 **[PhonePe Analysis](https://github.com/Khushi-8076/PhonePe_Analysis)**
 - Data analysis and visualization project based on PhonePe transactions.
+
+🔹 **[Student Depression Analysis Dashboard (Tableau)](https://github.com/Khushi-8076/Student-Depression-Analysis)**
+
+- Data analysis and visualization project based on student depression dataset.
+- Analyzed sleep duration, study hours, academic pressure, study satisfaction and financial stress.
+- **Tools Used:** Excel, MySQL, Tableau.
 
 ### 📫 Connect With Me
 - Email: dhuoonkhushi7@gmail.com
