@@ -45,6 +45,17 @@ B.Tech Information Technology graduate and aspiring Data Analyst with hands-on e
 - Analyzed sleep duration, study hours, academic pressure, study satisfaction and financial stress.
 - **Tools Used:** Excel, MySQL, Tableau.
 
+
+🔹 [AWS S3 + Snowflake + Power BI Data Analytics Project]()
+
+- Built a cloud-based data pipeline using Amazon S3 and Snowflake.
+- Configured AWS IAM roles and permissions for secure data access.
+- Created Snowflake Storage Integration and External Stage to connect AWS S3.
+- Loaded and transformed data using Snowflake SQL.
+- Connected Snowflake with Power BI for data visualization and dashboard development.
+- **Tools Used:** AWS S3, AWS IAM, Snowflake, SQL, Power BI.
+
+
 ### 📫 Connect With Me
 - Email: dhuoonkhushi7@gmail.com
 - LinkedIn: [LinkedIn](https://www.linkedin.com/in/khushid24/)
