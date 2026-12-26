@@ -3,23 +3,29 @@
 ## Aspiring Data Analyst | SQL | Python | Excel | Power BI
 B.Tech Information Technology graduate and aspiring Data Analyst with hands-on experience in SQL, Python, Excel, and Power BI. I enjoy transforming raw data into meaningful insights and interactive dashboards.
 
-## 🛠️ Skills
+## 🛠️ Technical Skills
 
-- **Languages:** Python, SQL
-- **Data Analysis:** Pandas, NumPy
-- **Visualization:** Power BI,Tableau, Matplotlib
-- **Database:** PostgreSQL, MySQL
-- **Excel:** Pivot Tables, VLOOKUP, Data Cleaning
-- **Power BI:** DAX, Power Query, Dashboard Development
-- **Other:** GitHub, Jupyter Notebook, Tableau Desktop 
+- **Programming Languages:** Python, SQL
+- **Data Analysis:** Pandas, NumPy, Data Cleaning, EDA
+- **Database & Cloud:** MySQL, PostgreSQL, Snowflake, AWS S3
+- **Cloud Security:** AWS IAM, IAM Roles & Policies
+- **Business Intelligence:** Power BI, Tableau, Advanced DAX
+- **ETL & Data Engineering:** ETL, Data Pipelines, Snowflake Storage Integration, External Stages
+- **Data Visualization:** Power BI Dashboards, Tableau Dashboards, Matplotlib
+- **Tools:** Excel, Power Query, GitHub
 
-- ## 📚 Currently Learning
+
+## 📚 Currently Learning
 
 - Advanced SQL
 - Python for Data Analysis
 - Advanced Power BI & DAX
-- Snowflake
-- Data Visualization
+- Snowflake & Snowflake SQL
+- AWS S3 & IAM
+- ETL & Data Pipeline Development
+- Cloud Data Integration
+- Advanced Data Visualization
+
 
 ## 📊 Featured Projects
 
@@ -46,7 +52,7 @@ B.Tech Information Technology graduate and aspiring Data Analyst with hands-on e
 - **Tools Used:** Excel, MySQL, Tableau.
 
 
-🔹 [AWS S3 + Snowflake + Power BI Data Analytics Project]()
+🔹 **[AWS S3 + Snowflake + Power BI Data Analytics Project](https://github.com/Khushi-8076/AgriClimate-Analytics-AWS-Snowflake-PowerBI)**
 
 - Built a cloud-based data pipeline using Amazon S3 and Snowflake.
 - Configured AWS IAM roles and permissions for secure data access.
